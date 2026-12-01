@@ -1,0 +1,16 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" x:Class="Distancia.MainPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Label Text="Distância entre dois pontos" FontSize="26" FontAttributes="Bold"/>
+            <Label Text="Ponto A" FontAttributes="Bold"/>
+            <Entry x:Name="campoX1" Placeholder="X₁" Keyboard="Numeric"/>
+            <Entry x:Name="campoY1" Placeholder="Y₁" Keyboard="Numeric"/>
+            <Label Text="Ponto B" FontAttributes="Bold"/>
+            <Entry x:Name="campoX2" Placeholder="X₂" Keyboard="Numeric"/>
+            <Entry x:Name="campoY2" Placeholder="Y₂" Keyboard="Numeric"/>
+            <Button Text="Calcular Distância" Clicked="Calcular"/>
+            <Label x:Name="resultado" FontSize="20"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

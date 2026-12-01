@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Bhaskara/Bhaskara.csproj" />
+  <Project Path="Distancia/Distancia.csproj" />
+</Solution>
